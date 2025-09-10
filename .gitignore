@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+rag_env/
+.env/
+
+# Environment variables
+*.env
+
+# FAISS index / vector store
+faiss_index/
+*.faiss
+*.npy
+
+# Uploads & temp files
+uploads/
+*.pdf
+*.docx
+*.csv
+*.json
+*.log
+*.tmp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/

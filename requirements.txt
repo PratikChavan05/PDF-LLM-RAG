@@ -1,0 +1,23 @@
+# Core dependencies
+fastapi
+uvicorn
+
+# Google Generative AI
+google-generativeai
+
+# LangChain & community integrations
+langchain
+langchain-community
+langchain-google-genai
+
+# PDF processing
+pypdf
+
+# Vector database
+faiss-cpu
+
+# Environment management
+python-dotenv
+
+# Required for file upload in FastAPI
+python-multipart
